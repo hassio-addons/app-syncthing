@@ -7,7 +7,7 @@ SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
 # Setup base
 ARG BUILD_ARCH=amd64
-ARG SYNCTHING_VERSION="v2.1.7"
+ARG SYNCTHING_VERSION="v2.2.0"
 RUN \
     apk add --no-cache \
         nginx=1.30.9-r0 \
