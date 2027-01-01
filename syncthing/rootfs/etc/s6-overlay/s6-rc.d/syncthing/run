@@ -9,10 +9,10 @@ declare log_level
 # Syncthing has its own, smaller, set of log levels.
 log_level="INFO"
 case "$(bashio::string.lower "$(bashio::config 'log_level' 'info')")" in
-    trace|debug)    log_level="DEBUG" ;;
-    info|notice)    log_level="INFO" ;;
-    warning)        log_level="WARN" ;;
-    error|fatal)    log_level="ERROR" ;;
+    trace | debug) log_level="DEBUG" ;;
+    info | notice) log_level="INFO" ;;
+    warning) log_level="WARN" ;;
+    error | fatal) log_level="ERROR" ;;
 esac
 
 bashio::log.info "Starting Syncthing..."
