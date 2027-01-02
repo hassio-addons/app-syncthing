@@ -25,9 +25,9 @@ if bashio::var.has_value "$(bashio::app.port 8384)"; then
     # the network and full administrative access.
     gui_user=""
     if bashio::fs.file_exists "/data/config.xml"; then
-        gui_user=$(\
+        gui_user=$(
             xmlstarlet sel -t -v "/configuration/gui/user" /data/config.xml \
-            2>/dev/null \
+                2> /dev/null
         ) || true
     fi
 
